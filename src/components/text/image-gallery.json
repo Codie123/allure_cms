@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_text_image_galleries",
+  "info": {
+    "displayName": "ImageGallery",
+    "icon": "landscape"
+  },
+  "options": {},
+  "attributes": {
+    "Images": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_text_text_blocks",
+  "info": {
+    "displayName": "TextBlock",
+    "icon": "alien"
+  },
+  "options": {},
+  "attributes": {
+    "Heading": {
+      "type": "string"
+    },
+    "Body": {
+      "type": "blocks"
+    }
+  },
+  "config": {}
+}
