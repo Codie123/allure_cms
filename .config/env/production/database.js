@@ -11,7 +11,8 @@ module.exports = ({ env }) => ({
       user: config.user,
       password: config.password,
       ssl: {
-        rejectUnauthorized: false
+        // This is the magic line that fixes the error
+        rejectUnauthorized: false 
       },
     },
     debug: false,
